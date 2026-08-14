@@ -1,0 +1,5 @@
+# public/projects — placeholder
+# Bu klasör 3D Planet Portfolio için proje görsellerini barındırır.
+# Sonradan gerçek PNG'leri buraya kopyalayın: carrent.png, jobit.png, tripguide.png
+# projectsData.js içindeki image yolu "/projects/<slug>.png" ile eşleşmeli.
+# Görsel yoksa ProjectCard gradient placeholder gösterecek.

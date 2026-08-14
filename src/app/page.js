@@ -1,6 +1,12 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import dynamic from "next/dynamic";
+
+const PlanetProjectsSection = dynamic(
+  () => import("@/components/portfolio/PlanetProjectsSection"),
+  { ssr: false, loading: () => <div style={{ height: "100vh", background: "#050708" }} /> }
+);
 
 export default function Home() {
   const heroContainerRef = useRef(null);
@@ -308,6 +314,71 @@ export default function Home() {
           </ul>
         </div>
       </nav>
+
+      <PlanetProjectsSection />
+
+      {/* Contact placeholder — koyu süreklilik (Q8) */}
+      <section
+        id="contact"
+        style={{
+          background: "#050708",
+          borderTop: "1px solid rgba(255,255,255,0.06)",
+          padding: "80px 24px",
+          textAlign: "center",
+        }}
+      >
+        <p
+          style={{
+            fontFamily: "HelveticaNeue Light, sans-serif",
+            fontSize: 13,
+            letterSpacing: "0.12em",
+            color: "rgba(255,255,255,0.45)",
+            marginBottom: 16,
+          }}
+        >
+          — Əlaqə
+        </p>
+        <h2
+          style={{
+            fontFamily: "HelveticaNeue Thin, sans-serif",
+            fontSize: "clamp(32px, 5vw, 56px)",
+            color: "#fff",
+            marginBottom: 16,
+          }}
+        >
+          Birlikdə quraq
+        </h2>
+        <p style={{ color: "rgba(255,255,255,0.6)", maxWidth: 520, margin: "0 auto 28px", lineHeight: 1.6 }}>
+          Ideyanızı planet miqyasında gerçəkləşdirmək üçün bizimlə əlaqə saxlayın.
+        </p>
+        <a
+          href="mailto:hello@webora.az"
+          style={{
+            display: "inline-flex",
+            padding: "14px 28px",
+            background: "#fff",
+            color: "#001011",
+            borderRadius: 6,
+            fontSize: 14,
+            fontWeight: 500,
+          }}
+        >
+          Danışaq →
+        </a>
+      </section>
+
+      <footer
+        style={{
+          background: "#050708",
+          borderTop: "1px solid rgba(255,255,255,0.06)",
+          padding: "24px",
+          textAlign: "center",
+          color: "rgba(255,255,255,0.35)",
+          fontSize: 12,
+        }}
+      >
+        © {new Date().getFullYear()} WEBORA — Bütün hüquqlar qorunur.
+      </footer>
     </main>
   );
 }
