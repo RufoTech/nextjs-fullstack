@@ -147,7 +147,7 @@ export function getOrbitPosition(index, total) {
   // Rev.1 sabit 3-lük üçün əl ilə tənzimlənmiş premium pozisiyalar
   const presets = [
     { top: "16%", left: "7%", rotate: "-4.5deg", z: 2, tz: -18 },
-    { top: "39%", right: "5%", rotate: "3deg", z: 3, tz: 22 },
+    { top: "30%", right: "5%", rotate: "3deg", z: 3, tz: 22 },
     { bottom: "12%", left: "12%", rotate: "-2deg", z: 1, tz: -8 },
   ];
   if (total === 3 && presets[index]) return presets[index];
